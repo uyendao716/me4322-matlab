@@ -85,7 +85,7 @@ eqn6 = cross(C-S3, -ForceC) + cross(D-S3, ForceD) == 0;
 eqn7 = -ForceE + ForceF + WEF == 0;
 
 % Sum of Moments = 0
-% S4
+% S4E x -FE - S4F X FF = 0
 eqn8 = cross(E-S4, -ForceE) + cross(F-S4, ForceF) == 0;
 
 % Equations for Link FG
